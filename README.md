@@ -7,7 +7,7 @@ This project was created to practice HTML structure, CSS styling, Flexbox, cards
 
 ## 🚀 Live Demo
 
-> ### 🔗 [🍴 View Reestar Live](YOUR_GITHUB_PAGES_LINK_HERE)
+> ### 🔗 [🍴 View Reestar Live](https://sherwinjclitus.github.io/Reestar/)
 
 ---
 
