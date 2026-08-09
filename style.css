@@ -1,0 +1,84 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.section-one {
+  background-color: black;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+.section-one h1 {
+  margin-bottom: 10px;
+}
+.section-one__navbar a {
+  text-decoration: none;
+  color: gray;
+  /* border-right: solid 1px gray; */
+  padding: 5px;
+  margin-top: 5px;
+}
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.cards {
+  display: flex;
+  flex-direction: column;
+  border: solid 2px black;
+  height: 500px;
+  width: 200px;
+  color: black;
+}
+.cards img {
+  height: 300px;
+  width: 200px;
+  object-fit: cover;
+}
+.cards h3{
+    text-align: center;
+}
+.order {
+  background-color: black;
+  color: white;
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+  margin-top: auto;
+  margin-bottom: 20px;
+  align-self: center;
+}
+.order:hover{
+    color: black;
+    background-color: white;
+    cursor: pointer;
+}
+.section-three {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.section-three__labels label {
+  display: inline-block;
+  width: 70px;
+  margin-bottom: 5px;
+}
+.section-three__button button {
+  width: 400px;
+  height: 25px;
+  background-color: yellow;
+  color: black;
+  border: none;
+}
+.section-three__button button:hover {
+  cursor: pointer;
+  background-color: darkgoldenrod;
+}
+.contact-container {
+  padding: 10px;
+  background-color: black;
+}
